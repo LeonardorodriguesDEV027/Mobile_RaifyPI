@@ -37,16 +37,16 @@
     <string name="pesticida_detectado">Pesticida detectado: incompatível com certificação</string>
     <string name="transição_solo_6meses">Transição do solo atingiu 6 meses</string>
     <string name="documento_treinamento">Emissão do documentação de treinamento orgânico</string>
-        
-        <!-- Bloco/Secção: Proximos Passos -->
+
+    <!-- Bloco/Secção: Proximos Passos -->
     <string name="proximos_passos">Próximos passos</string>
-        <!-- 1° Card -->
+    <!-- 1° Card -->
     <string name="relatorio_tecnico">Relatório técnico</string>
     <string name="relatorio_disponivel">Relatório disponível para leitura</string>
-        <!-- 2° Card -->
+    <!-- 2° Card -->
     <string name="documentos_propriedade">Documentos da proprieddade</string>
     <string name="necessario_auditoria">Necessário para autoria</string>
-        <!-- 3° Card -->
+    <!-- 3° Card -->
     <string name="conteudo_compostagem">Conteúdo sobre compostagem</string>
     <string name="couteudo_novo">Conteúdo novo lançado</string>
 
@@ -55,10 +55,10 @@
     <string name="botao_enviar">Enviar</string>
 
 
-        <!-- Bloco/Secção: Acesso Rápido  -->
+    <!-- Bloco/Secção: Acesso Rápido  -->
     <string name="acesso_rápido">Acesso rápido</string>
 
-        <!-- icones Acesso Rápido -->
+    <!-- icones Acesso Rápido -->
     <string name="propriedade">Propriedade</string>
     <string name="insumos">Insumos</string>
     <string name="calendario">Calendário</string>
@@ -67,13 +67,13 @@
     <string name="financeiro">Financeiro</string>
     <string name="safra">Safra</string>
     <string name="documentos">Documentos</string>
-        
 
-        <!-- Bloco/Secção: Uso de insumos + Gráfico -->
+
+    <!-- Bloco/Secção: Uso de insumos + Gráfico -->
     <string name="uso_insumos">Uso de insumos</string>
     <string name="kg_mes">Insumos químicos aplicados (kg/mês)</string>
 
-        <!-- Documentos enviados -->
+    <!-- Documentos enviados -->
     <string name="documentos_enviados">Documentos enviados</string>
     <string name="documentos_nome">[Nome do documento enviado]</string>
     <string name="documentos_propriedade2">Documentos da propriedade</string>
@@ -81,7 +81,7 @@
     <string name="pendente">Pendente</string>
     <string name="ver_documentos">Ver todos os documentos</string>
 
-        <!-- Strings Basicas -->
+    <!-- Strings Basicas -->
     <string name="logoraify">Logo Raify</string>
     <string name="voltar">Voltar</string>
     <string name="subtituloraify">Sistema de Apoio à Transição Orgânica</string>
@@ -95,7 +95,7 @@
     <string name="confirmarsenha">Confirmar Senha</string>
     <string name="redefinirsenha">Redefinir senha</string>
 
-        <!--Tela Escolha -->
+    <!--Tela Escolha -->
     <string name="quemesta">Quem está entrando hoje ?</string>
     <string name="selecionaperfil">Selecione qual perfil você deseja acessar</string>
     <string name="iconeagronomo">Ícone Agrônomo</string>
@@ -104,7 +104,7 @@
     <string name="textoagricultor">Acompanhamento do processo\n análises e suporte</string>
     <string name="toque">Toque para entrar</string>
 
-        <!--Telas Cadastro-->
+    <!--Telas Cadastro-->
     <string name="Cadastro">Cadastro</string>
     <string name="NomeCompleto">Nome Completo</string>
     <string name="SeuNome">Seu Nome</string>
@@ -114,9 +114,22 @@
     <string name="Cadastrar">Cadastrar</string>
 
 
-
-        <!-- Nav Header -->
+    <!-- Nav Header -->
     <string name="seuValdir">Seu Valdir</string>
     <string name="Transição3518meses">Transição 35% · 18 meses</string>
     <string name="fecharm">Fechar menu</string>
+
+    <!-- Relatorio -->
+    <string name="Relatorios">Relatorios</string>
+    <string name="SubtituloRelatorio">Gere relatórios e acompanhe o \n desempenho da sua produção.</string>
+    <string name="Periodo">Período</string>
+    <string name="ExemploPeriodo">dd/mm/aaaa</string>
+    <string name="GerarR">Gerar relatório</string>
+    <string name="Producao">Produção</string>
+    <string name="RelatorioP">Relatório de Produção</string>
+    <string name="RelatorioI">Relatório de Insumos</string>
+    <string name="Sustentabilidade">Sustentabilidade</string>
+    <string name="Personalizado">Personalizado</string>
+    <string name="ExemploPropriedade">Propriedade123</string>
+    <string name="Tags">Tags</string>
 </resources>
