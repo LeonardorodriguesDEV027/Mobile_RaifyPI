@@ -46,7 +46,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="2dp"
-                android:text="Voltar"
+                android:text="@string/voltar"
                 android:textColor="#11AE6A"
                 android:textSize="20sp"
                 android:textStyle="bold" />
@@ -86,7 +86,7 @@
                     android:layout_width="60dp"
                     android:layout_height="60dp"
                     android:layout_gravity="center"
-                    android:contentDescription="Logo Raify"
+                    android:contentDescription="@string/logoraify"
                     android:src="@drawable/folhinhalogo" />
             </FrameLayout>
 
@@ -96,9 +96,9 @@
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
                 android:layout_marginTop="8dp"
-                android:text="RAIFY"
+                android:text="@string/nome_aplicativo"
                 android:textColor="@color/black"
-                android:textSize="30dp"
+                android:textSize="30sp"
                 android:textStyle="bold" />
 
             <!--SUBTÍTULO-->
@@ -107,7 +107,7 @@
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
                 android:layout_marginTop="2dp"
-                android:text="Sistema de Apoio à Transição Orgânica"
+                android:text="@string/subtituloraify"
                 android:textColor="@color/black"
                 android:textSize="18sp" />
 
@@ -119,7 +119,7 @@
                 android:layout_gravity="center"
                 android:layout_marginTop="22dp"
                 android:gravity="center"
-                android:text="Insira seu e-mail cadastrado.\nPara o envio do código"
+                android:text="@string/insiraemailcodigo"
                 android:textColor="@color/black"
                 android:textSize="20sp"
                 android:textStyle="bold" />
@@ -129,7 +129,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="20dp"
                 android:layout_marginTop="20dp"
-                android:text="E-mail"
+                android:text="@string/email"
                 android:textColor="@color/black"
                 android:textSize="20sp"
                 android:textStyle="bold" />
@@ -138,12 +138,13 @@
                 android:id="@+id/edtEmail"
                 android:layout_width="288dp"
                 android:layout_height="54dp"
-                android:layout_marginLeft="20dp"
+                android:layout_marginStart="20dp"
                 android:layout_marginTop="3dp"
                 android:background="@drawable/bg_input"
-                android:hint="seu.email@exemplo.com"
+                android:hint="@string/exemploemail"
                 android:inputType="textEmailAddress"
                 android:paddingStart="16dp"
+                android:autofillHints="emailAddress"
                 android:paddingEnd="16dp" />
 
             <!-- BOTÃO "ENVIAR O CÓDIGO" -->
@@ -155,7 +156,7 @@
                 android:layout_marginTop="28dp"
                 android:layout_marginEnd="12dp"
                 android:background="@drawable/bg_botao"
-                android:text="Enviar o código"
+                android:text="@string/enviarcodigo"
                 android:textColor="@color/white"
                 android:textSize="20sp"
                 android:textStyle="bold"

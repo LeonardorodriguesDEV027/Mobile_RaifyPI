@@ -132,4 +132,23 @@
     <string name="Personalizado">Personalizado</string>
     <string name="ExemploPropriedade">Propriedade123</string>
     <string name="Tags">Tags</string>
+
+    <!-- DashBoard -->
+    <string name="UsodeInsumo">Uso de insumos químicos caiu de 120 kg em janeiro para 40 kg em junho</string>
+    <string name="numero1">1</string>
+    <string name="numero2">2</string>
+    <string name="numero3">3</string>
+    <string name="check">✓</string>
+    <string name="exclamacao">!</string>
+    <string name="data7_12">7/12</string>
+    <string name="no">no</string>
+    <string name="meses18">18meses</string>
+    <string name="porcento35">35%</string>
+    <string name="grafico">Gráfico de trasição</string>
+    <string name="notificacoes">Notificações</string
+        >
+    <!-- verificar email -->
+    <string name="insiraemailcodigo">Insira seu e-mail cadastrado.\nPara o envio do código</string>
+    <string name="enviarcodigo">Enviar o código</string>
+
 </resources>
