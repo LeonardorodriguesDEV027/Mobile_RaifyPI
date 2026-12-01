@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/nav_dashboard"
+            android:checked="true"
+            android:icon="@drawable/ic_home"
+            android:title="@string/menu_dashboard" />
+
+        <item android:id="@+id/nav_propriedade"
+            android:icon="@drawable/ic_propriedade"
+            android:title="@string/menu_propriedades" />
+
+        <item android:id="@+id/nav_insumos"
+            android:icon="@drawable/ic_insumos"
+            android:title="@string/insumos" />
+
+        <item android:id="@+id/nav_calendario"
+            android:icon="@drawable/ic_calendario"
+            android:title="@string/calendario" />
+
+        <item android:id="@+id/nav_solo"
+            android:icon="@drawable/ic_solo"
+            android:title="@string/solo" />
+
+        <item android:id="@+id/nav_certificacao"
+            android:icon="@drawable/ic_certificado"
+            android:title="@string/certificacao" />
+
+        <item android:id="@+id/nav_financeiro"
+            android:icon="@drawable/ic_financa"
+            android:title="@string/financeiro" />
+
+        <item android:id="@+id/nav_safra"
+            android:icon="@drawable/ic_safra"
+            android:title="@string/safra" />
+
+        <item android:id="@+id/nav_documentos"
+            android:icon="@drawable/ic_documentos"
+            android:title="@string/documentos" />
+    </group>
+
+    <!-- Transição orgânica (demais coleções do Firestore) -->
+    <item android:title="@string/menu_transicao_organica">
+        <menu>
+            <item android:id="@+id/nav_areas"
+                android:icon="@drawable/ic_agricultura"
+                android:title="@string/menu_areas" />
+            <item android:id="@+id/nav_diagnosticos"
+                android:icon="@drawable/ic_check2"
+                android:title="@string/menu_diagnosticos" />
+            <item android:id="@+id/nav_planos"
+                android:icon="@drawable/ic_progresso"
+                android:title="@string/menu_plano_transicao" />
+            <item android:id="@+id/nav_aplicacoes"
+                android:icon="@drawable/ic_insumos"
+                android:title="@string/menu_aplicacoes_manejo" />
+            <item android:id="@+id/nav_manejos"
+                android:icon="@drawable/ic_solo"
+                android:title="@string/menu_manejos_alternativos" />
+            <item android:id="@+id/nav_monitoramentos"
+                android:icon="@drawable/ic_camera"
+                android:title="@string/menu_monitoramentos" />
+            <item android:id="@+id/nav_acompanhamentos"
+                android:icon="@drawable/ic_agronomia"
+                android:title="@string/menu_acompanhamento_tecnico" />
+            <item android:id="@+id/nav_funcionarios"
+                android:icon="@drawable/ic_perfil"
+                android:title="@string/menu_funcionarios" />
+        </menu>
+    </item>
+
+    <group android:checkableBehavior="none">
+        <item android:id="@+id/nav_suporte"
+            android:icon="@drawable/ic_chat"
+            android:title="@string/menu_suporte" />
+        <item android:id="@+id/nav_ajuda"
+            android:icon="@drawable/ic_help"
+            android:title="@string/menu_ajuda" />
+        </group>
+</menu>
+

@@ -1,0 +1,471 @@
+<resources>
+    <string name="app_name">TCC_Raify</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="welcome_bg_content_description">Foto de agricultor em plantação orgânica </string>
+
+    <string name="nome_aplicativo">RAIFY</string>
+
+
+    <!-- Popup notificações -->
+    <string name="notificacao">Notificação</string>
+    <string name="marcar_como_lidas">Marcar como lidas</string>
+    <string name="nenhuma_notificacao">Nenhuma notificação por enquanto</string>
+
+
+    <!-- Popup Perfil -->
+    <string name="perfil">Perfil</string>
+    <string name="config">Configurações</string>
+    <string name="sair">Sair</string>
+
+
+    <!-- Tela de dashboard -->
+    <string name="bem_vindo">Bem-vindo,  </string>
+    <string name="trasicao_para_organico">Transição para orgânico</string>
+    <string name="ate_certificacao">até a certificação</string>
+    <string name="alertas_e_notificações">Alertas e notificações</string>
+    <string name="pesticida_detectado">Pesticida detectado: incompatível com certificação</string>
+    <string name="transição_solo_6meses">Transição do solo atingiu 6 meses</string>
+    <string name="documento_treinamento">Emissão do documentação de treinamento orgânico</string>
+        
+        <!-- Bloco/Secção: Proximos Passos -->
+    <string name="proximos_passos">Próximos passos</string>
+        <!-- 1° Card -->
+    <string name="relatorio_tecnico">Relatório técnico</string>
+    <string name="relatorio_disponivel">Relatório disponível para leitura</string>
+        <!-- 2° Card -->
+    <string name="documentos_propriedade">Documentos da proprieddade</string>
+    <string name="necessario_auditoria">Necessário para autoria</string>
+        <!-- 3° Card -->
+    <string name="conteudo_compostagem">Conteúdo sobre compostagem</string>
+    <string name="couteudo_novo">Conteúdo novo lançado</string>
+
+    <!-- Botões "Tela de Dasboard" -->
+    <string name="botao_ver">Ver</string>
+    <string name="botao_enviar">Enviar</string>
+
+
+        <!-- Bloco/Secção: Acesso Rápido  -->
+    <string name="acesso_rápido">Acesso rápido</string>
+
+        <!-- icones Acesso Rápido -->
+    <string name="propriedade">Propriedade</string>
+    <string name="insumos">Insumos</string>
+    <string name="calendario">Calendário</string>
+    <string name="solo">Solo</string>
+    <string name="certificacao">Certificação</string>
+    <string name="financeiro">Financeiro</string>
+    <string name="safra">Safra</string>
+    <string name="documentos">Documentos</string>
+        
+
+        <!-- Bloco/Secção: Uso de insumos + Gráfico -->
+    <string name="uso_insumos">Uso de insumos</string>
+    <string name="kg_mes">Insumos químicos aplicados (kg/mês)</string>
+
+        <!-- Documentos enviados -->
+    <string name="documentos_enviados">Documentos enviados</string>
+    <string name="documentos_nome">[Nome do documento enviado]</string>
+    <string name="documentos_propriedade2">Documentos da propriedade</string>
+    <string name="enviado">Enviado</string>
+    <string name="pendente">Pendente</string>
+    <string name="ver_documentos">Ver todos os documentos</string>
+
+
+    <!-- Nav Header -->
+    <string name="seuValdir">Seu Valdir</string>
+    <string name="Transição3518meses">Transição 35% · 18 meses</string>
+    <!-- Telas de cadastro (CadastroSimplesActivity) -->
+    <string name="cadastro_voltar">Voltar</string>
+    <string name="cadastro_novo_registro">Novo registro</string>
+    <string name="cadastro_salvar">Salvar</string>
+    <string name="cadastro_salvando">Salvando…</string>
+    <string name="cadastro_registros_salvos">Registros salvos</string>
+    <string name="cadastro_carregando">Carregando…</string>
+    <string name="cadastro_vazio">Nenhum registro ainda.</string>
+    <string name="cadastro_erro_carregar">Erro ao carregar: %1$s</string>
+    <string name="cadastro_erro_salvar">Erro ao salvar: %1$s</string>
+    <string name="cadastro_salvo">Salvo com sucesso!</string>
+    <string name="cadastro_sem_resposta">Sem resposta do Firebase. Verifique a internet.</string>
+    <string name="cadastro_obrigatorio">Preencha este campo</string>
+    <string name="cadastro_escolha">Escolha uma opção</string>
+    <string name="cadastro_rotulo_obrigatorio">%1$s *</string>
+    <string name="cadastro_pendente">⏳ Aguardando envio ao Firebase</string>
+    <string name="cadastro_resposta_suporte">Resposta do suporte</string>
+    <string name="cadastro_faca_login">Faça login novamente</string>
+
+    <!-- Dashboard: progresso do plano de transição (mesmo cálculo do site) -->
+    <string name="dash_progresso_percentual">%1$d%%</string>
+    <string name="dash_metas_concluidas">%1$d de %2$d metas</string>
+    <string name="dash_sem_plano">Sem plano</string>
+    <string name="dash_metas_subtitulo">concluídas no plano de transição</string>
+    <string name="dash_sem_plano_subtitulo">cadastre metas em Plano de transição</string>
+
+    <!-- Login e cadastro de conta -->
+    <string name="erro_sem_internet">Sem conexão com a internet</string>
+    <string name="login_erro_generico">Não foi possível entrar. Tente novamente.</string>
+    <string name="login_erro_entrar">Erro ao entrar: %1$s</string>
+    <string name="login_erro_perfil">Não foi possível ler seu perfil: %1$s</string>
+    <string name="login_sem_perfil">Perfil do usuário não encontrado. Fale com o administrador.</string>
+    <string name="login_bloqueado">Usuário bloqueado. Fale com o administrador.</string>
+    <string name="login_aguardando_aprovacao">Cadastro de agrônomo aguardando aprovação.</string>
+    <string name="login_conta_desativada">Conta não encontrada ou desativada</string>
+    <string name="login_credenciais_invalidas">E-mail ou senha incorretos</string>
+    <string name="conta_criada_produtor">Cadastro realizado! Faça login para continuar.</string>
+    <string name="conta_criada_agronomo">Cadastro enviado! Você poderá entrar assim que um administrador aprovar sua conta de agrônomo.</string>
+    <string name="conta_email_em_uso">Este e-mail já está cadastrado</string>
+    <string name="conta_senha_fraca">Senha fraca: use pelo menos 6 caracteres</string>
+    <string name="conta_erro">Erro ao cadastrar: %1$s</string>
+
+    <!-- Textos comuns a várias telas -->
+    <string name="comum_voltar">Voltar</string>
+    <string name="comum_logo">Logo Raify</string>
+    <string name="comum_slogan">Sistema de Apoio à Transição Orgânica</string>
+    <string name="comum_notificacoes">Notificações</string>
+    <string name="comum_tab_visao_geral">Visão Geral</string>
+    <string name="comum_tab_transacoes">Transações</string>
+    <string name="comum_tab_analises">Análises</string>
+    <string name="comum_filtrar_mes">Filtrar por mês:</string>
+    <string name="comum_email">E-mail</string>
+    <string name="comum_email_hint">seu.email@exemplo.com</string>
+    <string name="comum_senha">Senha</string>
+    <string name="comum_senha_hint">••••••••</string>
+    <string name="comum_confirmar_senha">Confirmar Senha</string>
+    <string name="comum_carregando">Carregando...</string>
+    <string name="comum_ok">OK</string>
+    <string name="comum_traco">-</string>
+    <string name="comum_informe_email">Informe o e-mail</string>
+    <string name="comum_email_invalido">E-mail inválido</string>
+    <string name="comum_informe_senha">Informe a senha</string>
+    <string name="comum_senha_minima">A senha deve ter no mínimo 6 caracteres</string>
+    <string name="comum_senhas_nao_coincidem">As senhas não coincidem</string>
+
+    <!-- Dashboard do agrônomo -->
+    <string name="agro_logo">Raify</string>
+    <string name="agro_titulo">RAIFY · Agrônomo</string>
+    <string name="agro_bem_vindo_padrao">Bem-vindo!</string>
+    <string name="agro_subtitulo">Acompanhe seus produtores na transição orgânica</string>
+    <string name="agro_minha_area">Minha área</string>
+    <string name="agro_falar_suporte">Falar com o suporte</string>
+    <string name="agro_bem_vindo">Bem-vindo, %1$s!</string>
+    <string name="agro_nenhum_cadastro">Nenhum cadastro ainda</string>
+    <string name="agro_erro_carregar">Não foi possível carregar</string>
+    <string name="agro_area_produtores">Produtores</string>
+    <string name="agro_area_propriedades">Propriedades atendidas</string>
+    <string name="agro_area_diagnosticos">Diagnósticos técnicos</string>
+    <string name="agro_area_atividades">Atividades</string>
+    <string name="agro_area_laudos">Laudos</string>
+    <string name="agro_area_equipamentos">Equipamentos</string>
+    <string name="agro_qtd_produtores">%1$d produtor(es)</string>
+    <string name="agro_qtd_propriedades">%1$d propriedade(s)</string>
+    <string name="agro_qtd_diagnosticos">%1$d diagnóstico(s)</string>
+    <string name="agro_qtd_atividades">%1$d atividade(s)</string>
+    <string name="agro_qtd_laudos">%1$d laudo(s)</string>
+    <string name="agro_qtd_equipamentos">%1$d equipamento(s)</string>
+
+    <!-- Código de verificação -->
+    <string name="codigo_instrucao">Insira o código de 6 dígitos\nenviado para o seu email</string>
+    <string name="codigo_titulo">Código</string>
+    <string name="codigo_nao_achou">Não achou o código?</string>
+    <string name="codigo_reenviar">Reenviar o código</string>
+    <string name="codigo_confirmar">Confirmar código</string>
+    <string name="codigo_sessao_expirada">Sessão expirada. Faça login novamente.</string>
+    <string name="codigo_erro_gerar">Erro ao gerar código. Tente novamente.</string>
+    <string name="codigo_enviado">Código enviado para %1$s</string>
+    <string name="codigo_erro_enviar">Erro ao enviar e-mail. Tente novamente.</string>
+    <string name="codigo_reenviar_em">Reenviar em %1$ds</string>
+    <string name="codigo_preencha">Preencha todos os 6 dígitos</string>
+    <string name="codigo_solicite_novo">Solicite um novo código</string>
+    <string name="codigo_ja_usado">Código já utilizado. Solicite um novo.</string>
+    <string name="codigo_expirado">Código expirado. Solicite um novo.</string>
+    <string name="codigo_invalido">Código inválido</string>
+    <string name="codigo_erro_validar">Erro ao validar código. Tente novamente.</string>
+
+    <!-- Financeiro -->
+    <string name="fin_abrir_menu">Abrir menu</string>
+    <string name="fin_subtitulo">"Receitas e Despesas - Mês de Maio "</string>
+    <string name="fin_novo_registro">+ Novo Registro</string>
+    <string name="fin_mes_padrao">Maio</string>
+    <string name="fin_receitas">Receitas</string>
+    <string name="fin_valor_receitas">R$ 15.628</string>
+    <string name="fin_despesas">Despesas</string>
+    <string name="fin_valor_despesas">R$ 8.340</string>
+    <string name="fin_saldo">Saldo</string>
+    <string name="fin_crescimento">Crescimento</string>
+    <string name="fin_crescimento_valor" formatted="false">+12.6%</string>
+    <string name="fin_grafico_titulo">Receitas e Despesas</string>
+    <string name="fin_ultimos_6_meses">Últimos 6 meses</string>
+    <string name="fin_6_meses">6 meses</string>
+    <string name="fin_3_meses">3 meses</string>
+    <string name="fin_1_mes">1 mês</string>
+    <string name="fin_media_receitas">Média das Receitas</string>
+    <string name="fin_valor_media">R$ 14.900</string>
+    <string name="fin_media_despesas">Média das Despesas</string>
+    <string name="fin_media_lucros">Média dos Lucros</string>
+    <string name="fin_erro_carregar">Erro ao carregar o financeiro: %1$s</string>
+    <string name="fin_analise_lancamentos">Lançamentos: %1$d</string>
+    <string name="fin_analise_receitas">Receitas: %1$s</string>
+    <string name="fin_analise_despesas">Despesas: %1$s</string>
+    <string name="fin_analise_lucro">Lucro: %1$s</string>
+    <string name="fin_analise_maior_despesa">Maior despesa: %1$s (%2$s)</string>
+    <string name="fin_analise_sem_tipo">%1$d lançamento(s) sem tipo \"receita\" ou \"despesa\" não entraram nos totais.</string>
+    <string name="fin_ultimos_3_meses">Últimos 3 meses</string>
+    <string name="fin_ultimo_mes">Último mês</string>
+
+    <!-- Login -->
+    <string name="login_esqueci_senha">Esqueci minha senha</string>
+    <string name="login_entrar">Entrar</string>
+
+    <!-- Redefinir senha -->
+    <string name="senha_nova">Nova Senha</string>
+    <string name="senha_redefinir">Redefinir senha</string>
+    <string name="senha_sessao_invalida">Sessão inválida. Renicie o processo.</string>
+    <string name="senha_tamanho_minimo">A senha precisa ter mínimo %1$d caracteres</string>
+    <string name="senha_redefinida">Senha redefinida com sucesso!</string>
+    <string name="senha_erro_redefinir">Erro ao redefinir a senha. Tente novamente.</string>
+
+    <!-- Dashboard do produtor -->
+    <string name="dash_nome_padrao">" Seu Valdir!"</string>
+    <string name="dash_grafico_desc">Gráfico de trasição</string>
+    <string name="dash_progresso_padrao" formatted="false">35%</string>
+    <string name="dash_tempo_padrao">18 meses</string>
+    <string name="dash_passo_1">1</string>
+    <string name="dash_passo_2">2</string>
+    <string name="dash_passo_3">3</string>
+    <string name="dash_grafico_insumos_desc">Uso de insumos químicos caiu de 120 kg em janeiro para 40 kg em junho</string>
+    <string name="dash_documentos_contador_padrao">0/0</string>
+    <string name="dash_nome_usuario">" %1$s!"</string>
+    <string name="dash_ajuda_mensagem">Use o Acesso rápido para cadastrar propriedades, insumos, análises de solo, safras e documentos. Tudo o que você salva fica guardado no Firebase e aparece aqui no dashboard.</string>
+    <string name="dash_compostagem_titulo">Compostagem</string>
+    <string name="dash_compostagem_mensagem">A compostagem transforma restos orgânicos em adubo natural, permitido na produção orgânica.\n\n1. Misture materiais verdes (restos de hortaliças, esterco) com materiais secos (palha, folhas secas), na proporção de cerca de 1 para 3.\n\n2. Monte a pilha em local sombreado, com camadas de 20 a 30 cm.\n\n3. Mantenha úmido como uma esponja torcida — nem seco, nem encharcado.\n\n4. Revire a cada 15 dias para entrar ar.\n\n5. Em 60 a 90 dias o composto fica escuro, com cheiro de terra, e está pronto.\n\nNão use restos de carne, laticínios ou materiais tratados com químicos.</string>
+    <string name="dash_relatorio_erro">Não foi possível acessar o Firebase. Verifique a internet e a configuração do Firestore.</string>
+    <string name="dash_rel_propriedades">Propriedades cadastradas: %1$d</string>
+    <string name="dash_rel_propriedade_item">"  • %1$s — %2$s ha (%3$s/%4$s)"</string>
+    <string name="dash_rel_plano">Plano de transição: %1$d de %2$d meta(s) concluída(s)</string>
+    <string name="dash_rel_aplicacoes">Aplicações de manejo: %1$d</string>
+    <string name="dash_rel_quimicos">"  • Com químicos: %1$d"</string>
+    <string name="dash_rel_ultimo_solo">Última análise de solo (%1$s, %2$s):</string>
+    <string name="dash_rel_solo_valores">"  • pH %1$s, matéria orgânica %2$s%%, qualidade %3$s%%"</string>
+    <string name="dash_rel_sem_solo">Nenhuma análise de solo cadastrada.</string>
+    <string name="dash_rel_safras">Safras: %1$d</string>
+    <string name="dash_rel_atividades">Atividades no calendário: %1$d</string>
+    <string name="dash_rel_documentos">Documentos: %1$d enviado(s), %2$d pendente(s)</string>
+    <string name="dash_documentos_contador">%1$d/%2$d</string>
+    <string name="dash_documentos_vazio">Nenhum documento cadastrado. Toque em \"Ver todos os documentos\" para adicionar.</string>
+    <string name="dash_documentos_erro">Não foi possível carregar os documentos.</string>
+    <string name="dash_badge_enviado">✓</string>
+    <string name="dash_badge_pendente">!</string>
+    <string name="dash_grafico_vazio">Nenhuma aplicação com químicos registrada.</string>
+    <string name="dash_grafico_unidade">kg</string>
+
+    <!-- Tela de escolha de perfil -->
+    <string name="escolha_titulo">Quem está entrando hoje ?</string>
+    <string name="escolha_subtitulo">Selecione qual perfil você deseja acessar</string>
+    <string name="escolha_icone_agricultor">Ícone Agricultor</string>
+    <string name="escolha_desc_agricultor">Acompanhamento do processo\n análises e suporte</string>
+    <string name="escolha_toque_entrar">Toque para entrar</string>
+    <string name="escolha_icone_agronomo">Ícone Agrônomo</string>
+    <string name="escolha_desc_agronomo">Diagnóstico técnico, laudos e\nrecomendações de manejo</string>
+
+    <!-- Tela inicial -->
+    <string name="inicial_bem_vindo">Bem-vindo de volta</string>
+    <string name="inicial_como_continuar">Como você quer continuar?</string>
+    <string name="inicial_escolha_opcao">Escolha uma opção para acessar seu plano de transição orgânica</string>
+    <string name="inicial_ja_tenho_conta">Já tenho conta</string>
+    <string name="inicial_entrar_email">Entrar com e-mail e senha</string>
+    <string name="inicial_sou_novo">Sou novo por aqui</string>
+    <string name="inicial_criar_conta">Criar uma conta gratuita</string>
+    <string name="inicial_termos">Ao continuar, você aceita os Termos e a Política de Privacidade</string>
+
+    <!-- Cadastro de conta -->
+    <string name="conta_nome_completo">Nome Completo</string>
+    <string name="conta_nome_hint">Seu Nome</string>
+    <string name="conta_telefone">Telefone</string>
+    <string name="conta_telefone_hint">" (99) 99999-9999"</string>
+    <string name="conta_senha_hint">••••••••••••</string>
+    <string name="conta_confirmar_hint">Digite a senha novamente</string>
+    <string name="conta_eu_sou">Eu sou</string>
+    <string name="conta_produtor">Produtor</string>
+    <string name="conta_agronomo">Agrônomo</string>
+    <string name="conta_cadastrar">Cadastrar</string>
+    <string name="conta_informe_nome">Informe seu nome</string>
+    <string name="conta_informe_telefone">Informe o telefone</string>
+    <string name="conta_confirme_senha">Confirme sua senha</string>
+
+    <!-- Histórico de transações -->
+    <string name="hist_titulo">Histórico de Transações</string>
+    <string name="hist_subtitulo">Todas as receitas e despesas registradas</string>
+    <string name="hist_todos">Todos</string>
+    <string name="hist_completo">"Histórico completo  ➔"</string>
+    <string name="hist_receita">Receita</string>
+    <string name="hist_erro_carregar">Erro ao carregar: %1$s</string>
+    <string name="hist_vazio">Nenhum lançamento ainda. Use \"Novo registro\" no Financeiro.</string>
+    <string name="hist_vazio_mes">Nenhum lançamento neste mês.</string>
+    <string name="hist_sem_data">Sem data</string>
+    <string name="hist_despesa">Despesa</string>
+    <string name="hist_valor_despesa">- %1$s</string>
+    <string name="hist_todos_meses">Todos os meses</string>
+    <string name="hist_analises_titulo">Análises — %1$s</string>
+    <string name="hist_analises_mensagem">Lançamentos: %1$d\n\nReceitas: %2$s\nDespesas: %3$s\nLucro: %4$s</string>
+
+    <!-- Verificar e-mail -->
+    <string name="verificar_instrucao">Insira seu e-mail cadastrado.\nVamos enviar um link para criar uma nova senha</string>
+    <string name="verificar_enviar_link">Enviar link de redefinição</string>
+    <string name="verificar_digite_email">Digite seu e-mail</string>
+    <string name="verificar_email_valido">Digite um e-mail válido</string>
+    <string name="verificar_titulo_dialogo">Verifique seu e-mail</string>
+    <string name="verificar_mensagem_dialogo">Se existir uma conta com %1$s, enviamos um link para criar uma nova senha. Confira também a caixa de spam.</string>
+    <string name="verificar_voltar_login">Voltar ao login</string>
+
+    <!-- Menu lateral (cabeçalho) -->
+    <string name="nav_fechar_menu">Fechar menu</string>
+    <string name="nav_inicial_avatar">V</string>
+
+    <!-- Menu lateral (itens) -->
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_propriedades">Propriedades</string>
+    <string name="menu_transicao_organica">Transição orgânica</string>
+    <string name="menu_areas">Áreas / Talhões</string>
+    <string name="menu_diagnosticos">Diagnósticos</string>
+    <string name="menu_plano_transicao">Plano de transição</string>
+    <string name="menu_aplicacoes_manejo">Aplicações de manejo</string>
+    <string name="menu_manejos_alternativos">Manejos alternativos</string>
+    <string name="menu_monitoramentos">Monitoramentos</string>
+    <string name="menu_acompanhamento_tecnico">Acompanhamento técnico</string>
+    <string name="menu_funcionarios">Funcionários</string>
+    <string name="menu_suporte">Suporte</string>
+    <string name="menu_ajuda">Ajuda</string>
+
+    <!-- RecoverCodeActivity -->
+    <string name="rec_digite_codigo">Digite os 6 dígitos do código</string>
+    <string name="rec_codigo">Código: %1$s</string>
+    <string name="rec_reenviando">Enviando código novamente...</string>
+
+    <!-- Repositório -->
+    <string name="repo_erro_desconhecido">erro desconhecido</string>
+    <string name="repo_sim">Sim</string>
+    <string name="repo_nao">Não</string>
+
+    <!-- Perfil e notificações -->
+    <string name="sessao_tipo_agronomo">Agrônomo</string>
+    <string name="sessao_tipo_admin">Administrador</string>
+    <string name="sessao_tipo_produtor">Produtor</string>
+    <string name="sessao_perfil_mensagem">E-mail: %1$s\nPerfil: %2$s</string>
+    <string name="sessao_fechar">Fechar</string>
+    <string name="sessao_notificacoes_mensagem">• Pesticida detectado: incompatível com certificação\n\n• Transição do solo atingiu 6 meses\n\n• Emissão da documentação de treinamento orgânico</string>
+
+    <!-- Telas de cadastro (TelasCadastro) -->
+    <string name="cadastro_campo_valor">%1$s: %2$s</string>
+    <string name="cadastro_tela_propriedades">Propriedades</string>
+    <string name="cadastro_tela_insumos">Insumos</string>
+    <string name="cadastro_tela_calendario">Calendário</string>
+    <string name="cadastro_tela_analises_de_solo">Análises de solo</string>
+    <string name="cadastro_tela_certificacao">Certificação</string>
+    <string name="cadastro_tela_financeiro">Financeiro</string>
+    <string name="cadastro_tela_safras">Safras</string>
+    <string name="cadastro_tela_documentos">Documentos</string>
+    <string name="cadastro_tela_areas_talhoes">Áreas / Talhões</string>
+    <string name="cadastro_tela_diagnostico">Diagnóstico</string>
+    <string name="cadastro_tela_plano_de_transicao">Plano de transição</string>
+    <string name="cadastro_tela_aplicacoes_de_manejo">Aplicações de manejo</string>
+    <string name="cadastro_tela_manejos_alternativos">Manejos alternativos</string>
+    <string name="cadastro_tela_monitoramento">Monitoramento</string>
+    <string name="cadastro_tela_acompanhamento_tecnico">Acompanhamento técnico</string>
+    <string name="cadastro_tela_funcionarios">Funcionários</string>
+    <string name="cadastro_tela_suporte">Suporte</string>
+    <string name="cadastro_tela_propriedades_atendidas">Propriedades atendidas</string>
+    <string name="cadastro_tela_produtores">Produtores</string>
+    <string name="cadastro_tela_diagnosticos_tecnicos">Diagnósticos técnicos</string>
+    <string name="cadastro_tela_atividades">Atividades</string>
+    <string name="cadastro_tela_equipamentos">Equipamentos</string>
+    <string name="cadastro_tela_laudos">Laudos</string>
+    <string name="cadastro_campo_nome_da_propriedade">Nome da propriedade</string>
+    <string name="cadastro_campo_tamanho_total_ha">Tamanho total (ha)</string>
+    <string name="cadastro_campo_area_de_producao_ha">Área de produção (ha)</string>
+    <string name="cadastro_campo_municipio">Município</string>
+    <string name="cadastro_campo_uf">UF</string>
+    <string name="cadastro_campo_ano_de_inicio_das_atividades">Ano de início das atividades</string>
+    <string name="cadastro_campo_insumo">Insumo</string>
+    <string name="cadastro_campo_tipo">Tipo</string>
+    <string name="cadastro_campo_unidade">Unidade</string>
+    <string name="cadastro_campo_estoque_atual">Estoque atual</string>
+    <string name="cadastro_campo_estoque_minimo">Estoque mínimo</string>
+    <string name="cadastro_campo_fornecedor">Fornecedor</string>
+    <string name="cadastro_campo_validade">Validade</string>
+    <string name="cadastro_campo_observacoes">Observações</string>
+    <string name="cadastro_campo_atividade">Atividade</string>
+    <string name="cadastro_campo_propriedade">Propriedade</string>
+    <string name="cadastro_campo_data">Data</string>
+    <string name="cadastro_campo_hora">Hora</string>
+    <string name="cadastro_campo_descricao">Descrição</string>
+    <string name="cadastro_campo_empresa_responsavel">Empresa responsável</string>
+    <string name="cadastro_campo_local_da_amostra">Local da amostra</string>
+    <string name="cadastro_campo_indice_de_qualidade" formatted="false">Índice de qualidade (%)</string>
+    <string name="cadastro_campo_ph">pH</string>
+    <string name="cadastro_campo_materia_organica" formatted="false">Matéria orgânica (%)</string>
+    <string name="cadastro_campo_nitrogenio" formatted="false">Nitrogênio (%)</string>
+    <string name="cadastro_campo_fosforo" formatted="false">Fósforo (%)</string>
+    <string name="cadastro_campo_potassio" formatted="false">Potássio (%)</string>
+    <string name="cadastro_campo_certificadora">Certificadora</string>
+    <string name="cadastro_campo_etapa_atual">Etapa atual</string>
+    <string name="cadastro_campo_status">Status</string>
+    <string name="cadastro_campo_data_prevista">Data prevista</string>
+    <string name="cadastro_campo_categoria">Categoria</string>
+    <string name="cadastro_campo_valor_r">Valor (R$)</string>
+    <string name="cadastro_campo_safra">Safra</string>
+    <string name="cadastro_campo_cultura">Cultura</string>
+    <string name="cadastro_campo_inicio">Início</string>
+    <string name="cadastro_campo_previsao_de_termino">Previsão de término</string>
+    <string name="cadastro_campo_area_ha">Área (ha)</string>
+    <string name="cadastro_campo_producao_prevista">Produção prevista</string>
+    <string name="cadastro_campo_nome_do_documento">Nome do documento</string>
+    <string name="cadastro_campo_nome_talhao">Nome / talhão</string>
+    <string name="cadastro_campo_de_transicao" formatted="false">% de transição</string>
+    <string name="cadastro_campo_area_talhao">Área / Talhão</string>
+    <string name="cadastro_campo_aplicacoes_por_ciclo">Aplicações por ciclo</string>
+    <string name="cadastro_campo_dependencia_quimica">Dependência química</string>
+    <string name="cadastro_campo_principais_alvos">Principais alvos</string>
+    <string name="cadastro_campo_acompanhamento_tecnico">Acompanhamento técnico</string>
+    <string name="cadastro_campo_situacao_de_referencia">Situação de referência</string>
+    <string name="cadastro_campo_meta_de_reducao_mudanca">Meta de redução / mudança</string>
+    <string name="cadastro_campo_meta_percentual">Meta percentual</string>
+    <string name="cadastro_campo_prazo">Prazo</string>
+    <string name="cadastro_campo_acao_principal">Ação principal</string>
+    <string name="cadastro_campo_responsavel">Responsável</string>
+    <string name="cadastro_campo_produto_pratica">Produto / prática</string>
+    <string name="cadastro_campo_quantidade">Quantidade</string>
+    <string name="cadastro_campo_motivo">Motivo</string>
+    <string name="cadastro_campo_evidencia_referencia_do_documento">Evidência / referência do documento</string>
+    <string name="cadastro_campo_pratica">Prática</string>
+    <string name="cadastro_campo_resultado_observado">Resultado observado</string>
+    <string name="cadastro_campo_praga_doenca_ocorrencia">Praga / doença / ocorrência</string>
+    <string name="cadastro_campo_nivel">Nível</string>
+    <string name="cadastro_campo_conduta">Conduta</string>
+    <string name="cadastro_campo_agronomo_tecnico">Agrônomo / técnico</string>
+    <string name="cadastro_campo_orientacao_tecnica">Orientação técnica</string>
+    <string name="cadastro_campo_proxima_visita">Próxima visita</string>
+    <string name="cadastro_campo_nome_completo">Nome completo</string>
+    <string name="cadastro_campo_funcao">Função</string>
+    <string name="cadastro_campo_telefone">Telefone</string>
+    <string name="cadastro_campo_e_mail">E-mail</string>
+    <string name="cadastro_campo_admissao">Admissão</string>
+    <string name="cadastro_campo_mensagem">Mensagem</string>
+    <string name="cadastro_campo_produtor_responsavel">Produtor responsável</string>
+    <string name="cadastro_campo_no_de_produtores">Nº de produtores</string>
+    <string name="cadastro_campo_progresso_da_transicao" formatted="false">Progresso da transição (%)</string>
+    <string name="cadastro_campo_principais_cultivos">Principais cultivos</string>
+    <string name="cadastro_campo_nome">Nome</string>
+    <string name="cadastro_campo_data_da_analise">Data da análise</string>
+    <string name="cadastro_campo_nivel_de_dependencia_quimica" formatted="false">Nível de dependência química (%)</string>
+    <string name="cadastro_campo_recomendacoes">Recomendações</string>
+    <string name="cadastro_campo_equipamento">Equipamento</string>
+    <string name="cadastro_campo_ultima_manutencao">Última manutenção</string>
+    <string name="cadastro_campo_modelo">Modelo</string>
+    <string name="cadastro_campo_ano">Ano</string>
+    <string name="cadastro_campo_horas_de_uso">Horas de uso</string>
+    <string name="cadastro_campo_capacidade">Capacidade</string>
+    <string name="cadastro_campo_tipo_de_analise">Tipo de análise</string>
+    <string name="cadastro_campo_laboratorio">Laboratório</string>
+    <string name="cadastro_campo_resultado">Resultado</string>
+    <string name="cadastro_campo_observacoes_parametros">Observações / parâmetros</string>
+</resources>
